@@ -1,0 +1,7 @@
+catDogClassifier/data/
+catDogClassifier/saved_model/*.pth
+venv/
+venv/.env/
+.DS_Store
+__pycache__/*.*
+catDogClassifier/app/__pycache__/*.*
